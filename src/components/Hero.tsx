@@ -12,7 +12,7 @@ export function Hero({ onResume }: { onResume: () => void }) {
       <p className="hero-lead">{profile.summary}</p>
       <div className="hero-actions">
         <a className="button button-primary" href="#projects">Explore my work <FaArrowDown /></a>
-        <button className="button button-quiet" onClick={onResume}><FaRegFilePdf /> View / save resume</button>
+        
         <button type="button" className="button inline-flex items-center gap-2 border-2 border-[#f26b4e] bg-[#f26b4e]/15 text-white font-semibold shadow-md transition-all hover:bg-[#f26b4e] hover:text-black focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f26b4e] focus-visible:ring-offset-2 focus-visible:ring-offset-[#141414]" onClick={onResume}>
           <FaRegFilePdf /> View / save resume
         </button>
