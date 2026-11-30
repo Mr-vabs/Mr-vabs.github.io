@@ -1,0 +1,87 @@
+{
+  "_help": "Identity + site copy. Tokens you can use in any text: {{yoe}} -> 3+   {{yoeYears}} -> 3   {{yoeExact}} -> 3 yrs 11 mos   {{projects}}   {{companies}}",
+  "name": "Vaibhav Kasaudhan",
+  "firstName": "Vaibhav",
+  "lastName": "Kasaudhan",
+  "avatar": "https://avatars.githubusercontent.com/u/33443357?v=4",
+  "location": "Gurgaon, India",
+  "website": "https://mr-vabs.github.io",
+  "languages": [
+    "English",
+    "Hindi"
+  ],
+  "roles": [
+    "Software License Manager",
+    "IT Operations & Automation",
+    "Python & React Developer",
+    "Linux & Cloud Enthusiast"
+  ],
+  "tagline": "I make enterprise IT easier to manage — and build tools that make the work better.",
+  "bio": "IT operations and software asset management professional with {{yoeExact}} of combined experience across enterprise software licensing, technical support and system administration. I work on compliance, reporting and automation, while building with Python, Django and React. Currently growing deeper into Linux, cloud infrastructure and DevOps.",
+  "openToWork": {
+    "enabled": true,
+    "badge": "OPEN TO WORK",
+    "note": "Delhi NCR · Gurgaon · Noida · Lucknow"
+  },
+  "social": {
+    "github": "https://github.com/Mr-vabs",
+    "linkedin": "https://linkedin.com/in/vebhv"
+  },
+  "contact": {
+    "email": "visitvabs@gmail.com",
+    "phone": "+91 93055 34970",
+    "showEmailOnSite": true,
+    "showPhoneOnSite": false
+  },
+  "yoe": {
+    "_help": "mode 'experience' = adds up every job in experience.json (gaps between jobs are NOT counted). mode 'since' = counts from the 'since' month until today. bonusMonths adds extra months (e.g. freelance work).",
+    "mode": "experience",
+    "since": "2022-11",
+    "bonusMonths": 0
+  },
+  "settings": {
+    "journeyOrder": "newest-first",
+    "projectsInitial": 6,
+    "showIntro": true
+  },
+  "intro": [
+    "Once upon a ticket…",
+    "a sysadmin met a keyboard…",
+    "…and started building things."
+  ],
+  "chapters": {
+    "prologue": {
+      "title": "Prologue",
+      "subtitle": "hello, stranger"
+    },
+    "toolbox": {
+      "no": "01",
+      "title": "The Toolbox",
+      "subtitle": "things I reach for every day"
+    },
+    "journey": {
+      "no": "02",
+      "title": "The Journey",
+      "subtitle": "how I got here, one ticket at a time"
+    },
+    "builds": {
+      "no": "03",
+      "title": "The Builds",
+      "subtitle": "things I made because I was curious"
+    },
+    "proof": {
+      "no": "04",
+      "title": "The Proof",
+      "subtitle": "badges, certs & good habits"
+    },
+    "next": {
+      "title": "To be continued…",
+      "subtitle": "the next chapter could involve you"
+    }
+  },
+  "resume": {
+    "fileName": "Vaibhav Kasaudhan",
+    "title": "IT Operations & Software Asset Management",
+    "summary": "IT Operations and Software Asset Management professional with {{yoeExact}} of combined experience across enterprise software licensing, IT support and system administration. Delivered measurable outcomes in software cost optimization, licence reclamation, compliance readiness and endpoint operations. Builds practical automation and internal tools using Python, Django, PowerShell and Linux, with working knowledge of React, SQL and Power BI."
+  }
+}

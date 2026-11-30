@@ -1,0 +1,275 @@
+[
+  {
+    "id": "pulseops",
+    "order": 10,
+    "title": "PulseOps — Plant & IT Governance Dashboard",
+    "category": "Professional / Internal",
+    "summary": "A Django-based operational dashboard for ticket governance, plant-level reporting, KPI visibility, mappings and audit-friendly exports.",
+    "why": "Built to make operational reporting more consistent, transparent and maintainable across distinct reporting scopes.",
+    "repo": "",
+    "live": "",
+    "tags": [
+      "Python",
+      "Django",
+      "SQL Server",
+      "Data Governance",
+      "Reporting"
+    ],
+    "featured": true,
+    "resume": true,
+    "badge": "Internal work · high-level overview only"
+  },
+  {
+    "id": "software-catalog",
+    "order": 20,
+    "title": "Software Self-Service Catalogue",
+    "category": "Professional / Internal",
+    "summary": "An internal portal that centralizes software installers, SOPs and licence-manager information for employee and support-engineer workflows.",
+    "why": "Created to reduce repetitive service requests and make approved software discovery and fulfilment easier.",
+    "repo": "",
+    "live": "",
+    "tags": [
+      "Python",
+      "Django",
+      "Linux",
+      "IT Operations"
+    ],
+    "featured": true,
+    "resume": true,
+    "badge": "Internal work · no public demo"
+  },
+  {
+    "id": "sccm-utility",
+    "order": 30,
+    "title": "SCCM Deployment & Troubleshooting Utility",
+    "category": "Automation",
+    "summary": "Utilities supporting local and remote software installation, troubleshooting and repeatable deployment workflows.",
+    "why": "Built to reduce repetitive steps and help engineers investigate common installation bottlenecks.",
+    "repo": "",
+    "live": "",
+    "tags": [
+      "PowerShell",
+      "SCCM",
+      "Windows",
+      "Automation"
+    ],
+    "featured": true,
+    "resume": false,
+    "badge": "Internal tooling"
+  },
+  {
+    "id": "chatpress",
+    "order": 40,
+    "title": "ChatPress / BaatKarlo",
+    "category": "Full-stack",
+    "summary": "A Django-based communication project integrating a Telegram bot for streamlined communication and task handling.",
+    "why": "Explored Telegram API integration, backend workflows and Linux-compatible development.",
+    "repo": "https://github.com/Mr-vabs/baatkarlo",
+    "live": "https://vebhvv.pythonanywhere.com/",
+    "tags": [
+      "Django",
+      "Python",
+      "Telegram API",
+      "Git"
+    ],
+    "featured": true,
+    "resume": true
+  },
+  {
+    "id": "skoolverse-erp",
+    "order": 50,
+    "title": "ERP System — SkoolVerse",
+    "category": "Full-stack",
+    "summary": "A school ERP prototype covering student, staff and course-related modules.",
+    "why": "Explored a larger Django application with interconnected modules and user roles.",
+    "repo": "https://github.com/Mr-vabs/ERP",
+    "live": "http://grouperp.pythonanywhere.com/",
+    "tags": [
+      "Django",
+      "Python",
+      "ERP"
+    ],
+    "featured": false,
+    "resume": false
+  },
+  {
+    "id": "server-training",
+    "order": 60,
+    "title": "Windows Server & Active Directory Lab",
+    "category": "Infrastructure",
+    "summary": "Hands-on server lab configuring a forest, DC/ADC, DNS lookups, client machines and Active Directory groups.",
+    "why": "Built practical familiarity with Windows Server infrastructure and identity management.",
+    "repo": "",
+    "live": "",
+    "tags": [
+      "Windows Server",
+      "Active Directory",
+      "DNS"
+    ],
+    "featured": false,
+    "badge": "Hands-on lab",
+    "resume": false
+  },
+  {
+    "id": "random-anime",
+    "order": 70,
+    "title": "Random Anime App",
+    "category": "Extras",
+    "summary": "A React app that fetches random anime with dynamic filters and a responsive interface.",
+    "why": "Practised REST API integration and dynamic UI state.",
+    "repo": "https://github.com/Mr-vabs/get-random-anime",
+    "live": "https://mr-vabs.github.io/get-random-anime/",
+    "tags": [
+      "React",
+      "REST API"
+    ],
+    "featured": false,
+    "resume": false
+  },
+  {
+    "id": "lovefile",
+    "order": 80,
+    "title": "LoveFile",
+    "category": "Extras",
+    "summary": "A minimal file-sharing interface for uploading, viewing and sharing files anonymously.",
+    "why": "Focused on a simple utility flow and minimal interface.",
+    "repo": "https://github.com/Mr-vabs/LoveFile",
+    "live": "https://lobshare.netlify.app/",
+    "tags": [
+      "React",
+      "Netlify"
+    ],
+    "featured": false,
+    "resume": false
+  },
+  {
+    "id": "tshippo",
+    "order": 90,
+    "title": "Tshippo",
+    "category": "Extras",
+    "summary": "A playful frontend experiment around a minimal file-sharing interface.",
+    "why": "Used to explore interface interactions and deployment workflows.",
+    "repo": "https://github.com/Mr-vabs/tshippo",
+    "live": "https://thippo.netlify.app/",
+    "tags": [
+      "React",
+      "Netlify"
+    ],
+    "featured": false,
+    "resume": false
+  },
+  {
+    "id": "app-landing",
+    "order": 100,
+    "title": "App Landing React",
+    "category": "Extras",
+    "summary": "A responsive app landing page built with React and utility-first styling.",
+    "why": "A practice project for component structure and responsive UI.",
+    "repo": "https://github.com/Mr-vabs/app-landing",
+    "live": "https://mr-vabs.github.io/app-landing/",
+    "tags": [
+      "React",
+      "Tailwind CSS"
+    ],
+    "featured": false,
+    "resume": false
+  },
+  {
+    "id": "recipe-app",
+    "order": 110,
+    "title": "Recipe App",
+    "category": "Extras",
+    "summary": "Recipe discovery interface with filtering and category search.",
+    "why": "Practised API-backed data rendering and filtering.",
+    "repo": "https://github.com/Mr-vabs/RecipeApp",
+    "live": "https://mr-vabs.github.io/RecipeApp",
+    "tags": [
+      "React",
+      "Bootstrap",
+      "REST API"
+    ],
+    "featured": false,
+    "resume": false
+  },
+  {
+    "id": "fitness-website",
+    "order": 120,
+    "title": "Fitness Landing Page",
+    "category": "Extras",
+    "summary": "A responsive landing page concept for a fitness brand.",
+    "why": "Created to practise layout, styling and responsive web design.",
+    "repo": "https://github.com/Mr-vabs/fitness-website",
+    "live": "https://mr-vabs.github.io/fitness-website/",
+    "tags": [
+      "HTML",
+      "CSS"
+    ],
+    "featured": false,
+    "resume": false
+  },
+  {
+    "id": "appointments",
+    "order": 130,
+    "title": "Appointments Demo Site",
+    "category": "Extras",
+    "summary": "A Django-based appointment booking demo with forms and validation.",
+    "why": "Built to practise Django forms, ORM workflows and server-side validation.",
+    "repo": "https://github.com/Mr-vabs/vbtutes",
+    "live": "https://vebhv2vbtutes.pythonanywhere.com/",
+    "tags": [
+      "Django",
+      "Python"
+    ],
+    "featured": false,
+    "resume": false
+  },
+  {
+    "id": "poll-app",
+    "order": 140,
+    "title": "Django Poll App",
+    "category": "Extras",
+    "summary": "A basic voting application for polls and survey creation.",
+    "why": "Practised Django views, models and template-driven workflows.",
+    "repo": "https://github.com/Mr-vabs/pollsite",
+    "live": "https://vebhv2pollapps.pythonanywhere.com/",
+    "tags": [
+      "Django",
+      "Python"
+    ],
+    "featured": false,
+    "resume": false
+  },
+  {
+    "id": "apps-showcase",
+    "order": 150,
+    "title": "Apps Showcase",
+    "category": "Extras",
+    "summary": "A gallery of mini applications built with HTML/CSS and embedded previews.",
+    "why": "Created a single hub to share smaller web experiments.",
+    "repo": "https://github.com/Mr-vabs/apps",
+    "live": "https://mr-vabs.github.io/apps/",
+    "tags": [
+      "HTML",
+      "CSS"
+    ],
+    "featured": false,
+    "resume": false
+  },
+  {
+    "id": "bootstrap-site",
+    "order": 160,
+    "title": "Bootstrap Website",
+    "category": "Extras",
+    "summary": "A basic responsive website template created while learning Bootstrap.",
+    "why": "Practised Bootstrap grid systems and components.",
+    "repo": "https://github.com/Mr-vabs/opsite",
+    "live": "https://mr-vabs.github.io/opsite/",
+    "tags": [
+      "Bootstrap",
+      "HTML",
+      "CSS"
+    ],
+    "featured": false,
+    "resume": false
+  }
+]

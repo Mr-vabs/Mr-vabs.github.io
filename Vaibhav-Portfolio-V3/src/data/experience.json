@@ -1,0 +1,135 @@
+[
+  {
+    "id": "microland",
+    "role": "Senior Executive - Asset Management & IT Operations",
+    "company": "Microland Limited",
+    "client": "Maruti Suzuki",
+    "location": "Gurgaon, India",
+    "start": "2024-04",
+    "end": null,
+    "summary": "Enterprise software asset management, licence governance, reporting and IT operations.",
+    "tech": [
+      "Software Asset Management",
+      "SCCM",
+      "PowerShell",
+      "Python",
+      "Django",
+      "Power BI",
+      "Linux"
+    ],
+    "metrics": [
+      {
+        "value": "~20%",
+        "label": "software cost saved"
+      },
+      {
+        "value": "100+",
+        "label": "unused licences reclaimed"
+      },
+      {
+        "value": "2M+",
+        "label": "installation rows reported"
+      },
+      {
+        "value": "80%",
+        "label": "fewer incorrect installs"
+      },
+      {
+        "value": "0",
+        "label": "audit penalties"
+      }
+    ],
+    "bullets": [
+      {
+        "text": "Cost Optimization: Audited software usage and reclaimed inactive enterprise licences, including Adobe and AutoCAD; completed no-dues transfers that contributed to ~20% direct software cost savings and removed 100+ unused licences before renewal cycles.",
+        "resume": true
+      },
+      {
+        "text": "Licence Reharvesting: Reclaimed allocated licences by revoking entitlements no longer required by existing users and reallocating available capacity to fulfil new software requests.",
+        "resume": true
+      },
+      {
+        "text": "Vendor & Contract Renewals: Coordinated Adobe and AutoCAD licence renewals, reviewing entitlement requirements and SKU changes to support compliant renewals and continuity.",
+        "resume": true
+      },
+      {
+        "text": "Adobe SKU Migration: Successfully migrated 500+ users to revised Adobe SKUs during contract renewal, coordinating entitlement changes while maintaining user continuity.",
+        "resume": true
+      },
+      {
+        "text": "Reporting & Governance: Replaced fragmented trackers with a centralized Power BI reporting workflow covering 2M+ installation records, improving inventory visibility, true-up reporting and audit readiness.",
+        "resume": true
+      },
+      {
+        "text": "Compliance & Risk: Resolved vendor compliance issues using system-level evidence and documented controls, maintaining zero audit penalties.",
+        "resume": true
+      },
+      {
+        "text": "Workflow Improvement: Streamlined software request and approval workflows and delivered compliance awareness to engineers, contributing to 80% fewer incorrect software installations.",
+        "resume": true
+      },
+      {
+        "text": "Automation & Tooling: Built an internal Django/Python software catalogue with installers, SOPs and licence-manager guidance; developed PowerShell utilities for local/remote SCCM deployment and troubleshooting.",
+        "resume": true
+      },
+      {
+        "text": "Operations: Manage daily licence approvals, software inventory, unauthorized/deprecated software flags, compliance reporting and coordination across Asset Management, SCCM and End User Services.",
+        "resume": false
+      }
+    ]
+  },
+  {
+    "id": "wipro",
+    "role": "System Administrator - Technical Support",
+    "company": "Wipro Limited",
+    "client": "ICICI Bank",
+    "location": "Mumbai, India",
+    "start": "2022-11",
+    "end": "2024-01",
+    "summary": "Domain, desktop and incident management for a 350+ user trading-floor environment.",
+    "tech": [
+      "Windows Server",
+      "Active Directory",
+      "Group Policy",
+      "RDP",
+      "ITSM",
+      "Endpoint Support"
+    ],
+    "metrics": [
+      {
+        "value": "350+",
+        "label": "critical users supported"
+      },
+      {
+        "value": "200+",
+        "label": "systems supported"
+      },
+      {
+        "value": "30%",
+        "label": "less system downtime"
+      }
+    ],
+    "bullets": [
+      {
+        "text": "Infrastructure Administration: Configured and maintained Domain Controller (DC) and Additional Domain Controller (ADC) environments, connecting client machines and supporting domain availability and redundancy.",
+        "resume": true
+      },
+      {
+        "text": "System Administration: Delivered OS deployments, security patching and application updates across server and client environments, contributing to a 30% reduction in system downtime.",
+        "resume": true
+      },
+      {
+        "text": "ITSM & User Support: Managed incidents and service requests against defined SLAs for 350+ critical Dealing Room users through onsite and remote support.",
+        "resume": true
+      },
+      {
+        "text": "Endpoint Support: Provided technical support across 200+ systems and managed user profiles, Group Policy and secure Remote Desktop Protocol access.",
+        "resume": true
+      },
+      {
+        "text": "Supported asset replacement, system compliance and routine maintenance activities.",
+        "resume": false
+      }
+    ]
+  }
+]

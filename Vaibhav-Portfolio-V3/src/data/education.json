@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bca",
+    "degree": "Bachelor of Computer Applications (BCA)",
+    "institution": "Mohyal Educational and Research Institute of Technology",
+    "location": "New Delhi, Delhi",
+    "start": "2025-01",
+    "end": null,
+    "expectedEnd": "2028",
+    "note": "Currently pursuing."
+  },
+  {
+    "id": "diploma",
+    "degree": "Diploma in Computer Science and Engineering",
+    "institution": "Government Polytechnic Aadampur Tarabganj",
+    "location": "Gonda, Uttar Pradesh",
+    "start": "2019-08",
+    "end": "2022-08",
+    "note": "15 years full-time education (10+2+3)."
+  }
+]

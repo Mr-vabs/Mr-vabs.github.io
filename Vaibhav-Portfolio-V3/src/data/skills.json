@@ -1,0 +1,81 @@
+[
+  {
+    "title": "System Administration & Linux",
+    "emoji": "🐧",
+    "items": [
+      {
+        "name": "Linux Administration",
+        "top": true
+      },
+      "Bash Scripting",
+      "SSH",
+      "Cron",
+      {
+        "name": "Active Directory",
+        "top": true
+      },
+      "Windows Server (DC/ADC)",
+      "Group Policy",
+      "Endpoint Administration"
+    ]
+  },
+  {
+    "title": "IT Operations & Service Management",
+    "emoji": "🎧",
+    "items": [
+      {
+        "name": "Software Asset Management",
+        "top": true
+      },
+      {
+        "name": "Licence Compliance",
+        "top": true
+      },
+      "SCCM / MECM",
+      "ITSM & SLA Management",
+      "ServiceNow / SymphonyAI iServe",
+      "Software Deployment",
+      "Technical Support",
+      "Audit & True-up Reporting"
+    ]
+  },
+  {
+    "title": "Automation & Development",
+    "emoji": "⚙️",
+    "items": [
+      {
+        "name": "Python",
+        "top": true
+      },
+      {
+        "name": "PowerShell",
+        "top": true
+      },
+      "Django",
+      {
+        "name": "React",
+        "top": true
+      },
+      "JavaScript",
+      "TypeScript",
+      "Git & GitHub",
+      "HTML / CSS",
+      "SQL"
+    ]
+  },
+  {
+    "title": "Data & Reporting",
+    "emoji": "📊",
+    "items": [
+      {
+        "name": "Power BI",
+        "top": true
+      },
+      "Advanced Excel",
+      "Pivot Tables & Lookups",
+      "Data Analysis",
+      "Inventory Reporting",
+      "Compliance Dashboards"
+    ]
+  }
+]

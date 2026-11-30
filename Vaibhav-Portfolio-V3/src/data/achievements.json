@@ -1,0 +1,42 @@
+[
+  {
+    "id": "hacksquad",
+    "emoji": "🏆",
+    "title": "HackSquad — Top 10",
+    "text": "Ranked in the Top 10 in HackSquad (2022).",
+    "date": "2022-10",
+    "dateLabel": "2022",
+    "onTimeline": true,
+    "resume": true
+  },
+  {
+    "id": "hacktoberfest",
+    "emoji": "🎃",
+    "title": "Hacktoberfest Contributor",
+    "text": "Contributed in 2021, 2022 and 2023 — 6+ pull requests each year, with official swag.",
+    "date": "2021-10",
+    "dateLabel": "2021–2023",
+    "onTimeline": true,
+    "resume": true
+  },
+  {
+    "id": "google-genai",
+    "emoji": "✨",
+    "title": "Google Generative AI Course",
+    "text": "Completed a Google course focused on Generative AI fundamentals.",
+    "resume": true
+  },
+  {
+    "id": "google-it",
+    "emoji": "🎓",
+    "title": "Google IT Support Specialization",
+    "text": "Training across system administration, networking and technical troubleshooting.",
+    "resume": true
+  },
+  {
+    "id": "linux",
+    "emoji": "🐧",
+    "title": "Linux on the Command Line",
+    "text": "Hands-on use of Kali, Arch and Ubuntu, including CLI-based user and permission management."
+  }
+]
