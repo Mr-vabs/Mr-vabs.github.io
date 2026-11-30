@@ -1,118 +1,22 @@
-import { Hero } from "./components/Hero";
-import { Skills } from "./components/Skills";
-import { Experience } from "./components/Experience";
-import { Projects } from "./components/Projects";
-import { EducationAchievements } from "./components/EducationAchievements";
-import { Footer } from "./components/Footer";
-
-import { useState, useEffect } from "react";
+import { useEffect, useState } from "react";
 import { FaMoon, FaSun } from "react-icons/fa";
-import Particles, { initParticlesEngine } from "@tsparticles/react";
-import { loadSlim } from "@tsparticles/slim";
+import { profile } from "./data/profile";
+import { Hero } from "./components/Hero";
+import { Experience } from "./components/Experience";
+import { Skills } from "./components/Skills";
+import { Projects } from "./components/Projects";
+import { MoreAbout } from "./components/MoreAbout";
+import { Footer } from "./components/Footer";
+import { Resume } from "./components/Resume";
 
 export default function App() {
-  const [darkMode, setDarkMode] = useState(() => {
-    // Check local storage first
-    const savedTheme = localStorage.getItem("theme");
-    if (savedTheme) {
-      return savedTheme === "dark";
-    }
-    // Fallback to system theme
-    return window.matchMedia("(prefers-color-scheme: dark)").matches;
-  });
-
-  const [particlesInit, setParticlesInit] = useState(false);
-
-  useEffect(() => {
-    // Save theme to local storage when it changes
-    localStorage.setItem("theme", darkMode ? "dark" : "light");
-
-    // Explicitly add or remove the 'dark' class on the HTML element
-    // This is required when Tailwind is configured with darkMode: 'class'
-    const root = document.documentElement;
-    if (darkMode) {
-      root.classList.add("dark");
-    } else {
-      root.classList.remove("dark");
-    }
-  }, [darkMode]);
-
-  useEffect(() => {
-    // Listen for system theme changes
-    const mediaQuery = window.matchMedia("(prefers-color-scheme: dark)");
-    const handleChange = (e: MediaQueryListEvent) => {
-      // If the user hasn't explicitly set a preference in local storage, follow system preference
-      const savedTheme = localStorage.getItem("theme");
-      if (!savedTheme) {
-        setDarkMode(e.matches);
-      }
-    };
-
-    mediaQuery.addEventListener("change", handleChange);
-    return () => mediaQuery.removeEventListener("change", handleChange);
-  }, []);
-
-  useEffect(() => {
-    initParticlesEngine(async (engine) => {
-      await loadSlim(engine);
-    }).then(() => {
-      setParticlesInit(true);
-    });
-  }, []);
-
-  const toggleDarkMode = () => setDarkMode(prev => !prev);
-
-  return (
-    <div
-      className={
-        darkMode ? "bg-slate-900 text-white min-h-screen" : "bg-yellow-50 text-gray-900 min-h-screen"
-      }
-    >
-
-      <button
-        onClick={toggleDarkMode}
-        className="fixed top-4 right-4 z-50 p-3 bg-white dark:bg-slate-800 text-gray-800 dark:text-yellow-300 rounded-full shadow-lg ring-2 ring-gray-300 dark:ring-yellow-400 hover:scale-110 transition active:scale-95 touch-manipulation"
-        aria-label="Toggle theme"
-        data-aos="fade-left" data-aos-delay="10"
-      >
-        {darkMode ? <FaSun className="w-5 h-5" /> : <FaMoon className="w-5 h-5" />}
-      </button>
-
-      {particlesInit && (
-        <Particles
-          key={darkMode ? "dark" : "light"}
-          id="tsparticles"
-          options={{
-            fullScreen: { enable: false },
-            background: { color: "transparent" },
-            particles: {
-              color: { value: darkMode ? "#ffffff" : "#000000" },
-              number: { value: 80 },
-              size: { value: 3 },
-              move: { enable: true, speed: 1 },
-              opacity: { value: darkMode ? 0.3 : 0.2 },
-              links: {
-                enable: true,
-                color: darkMode ? "#ffffff" : "#000000",
-                opacity: darkMode ? 0.3 : 0.2
-              }
-            }
-          }}
-          className="absolute inset-0 z-0 pointer-events-none"
-        />
-      )}
-
-      <main className="max-w-5xl mx-auto px-4 py-12 space-y-12 relative z-10">
-        <Hero />
-        <Skills />
-        <Experience />
-        <Projects />
-        <EducationAchievements />
-      </main>
-
-      <div className="relative z-10">
-        <Footer />
-      </div>
-    </div>
-  );
+ const [dark, setDark] = useState(() => localStorage.getItem("theme") === "dark" || (!localStorage.getItem("theme") && window.matchMedia("(prefers-color-scheme: dark)").matches));
+ const [resumeOpen, setResumeOpen] = useState(false);
+ useEffect(() => { document.documentElement.dataset.theme = dark ? "dark" : "light"; localStorage.setItem("theme", dark ? "dark" : "light"); }, [dark]);
+ useEffect(() => { document.title = `${profile.name} | Portfolio`; }, []);
+ return <div className="app-shell">
+  <header className="topbar"><a href="#home" className="brand-mark">VK<span>.</span></a><nav><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#about">About</a></nav><button className="icon-button theme-toggle" onClick={() => setDark(!dark)} aria-label="Toggle colour theme">{dark ? <FaSun/> : <FaMoon/>}</button></header>
+  <main><Hero onResume={() => setResumeOpen(true)}/><div className="story-divider"><span>01 — THE STORY</span><i>✳</i></div><Experience/><div className="story-divider"><span>02 — THE TOOLKIT</span><i>〰</i></div><Skills/><div className="story-divider"><span>03 — THE BUILDS</span><i>✦</i></div><Projects/><div className="story-divider"><span>04 — BEYOND THE SCREEN</span><i>↗</i></div><MoreAbout/><section className="contact-band section-wrap"><div><span className="eyebrow">HAVE A GOOD PROBLEM?</span><h2>Let's make something<br/><em>work better.</em></h2></div><a className="button button-primary" href={`mailto:${profile.email}`}>Get in touch ↗</a></section></main>
+  <Footer/>{resumeOpen && <Resume onClose={() => setResumeOpen(false)}/>}
+ </div>;
 }

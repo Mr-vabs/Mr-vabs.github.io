@@ -1,59 +1,31 @@
-// File: src/components/Hero.tsx
+import { FaArrowDown, FaGithub, FaLinkedin, FaRegFilePdf } from "react-icons/fa";
+import { profile } from "../data/profile";
+import { getTotalExperience } from "../lib/experience";
 
-import { FaGithub, FaLinkedin } from "react-icons/fa";
-import Typewriter from "typewriter-effect";
-
-const profileURL = "https://avatars.githubusercontent.com/u/33443357?v=4";
-
-export const Hero = () => {
-  return (
-    <section
-      className="text-center space-y-4"
-      data-aos="zoom-in"
-      data-aos-delay="100"
-    >
-      <img
-        src={profileURL}
-        alt="Vaibhav's profile"
-        className="w-32 h-32 mx-auto rounded-full shadow-lg"
-      />
-      <h1 className="text-4xl font-bold">Vaibhav Kasaudhan</h1>
-
-      {/* Typing effect */}
-      <div className="text-lg text-blue-500">
-        <Typewriter
-          options={{
-            strings: [
-              "Software License Manager",
-              "React and Python Dev",
-              "Tech Support Engineer"
-            ],
-            autoStart: true,
-            loop: true
-          }}
-        />
+export function Hero({ onResume }: { onResume: () => void }) {
+  const experience = getTotalExperience();
+  return <section className="hero section-wrap" id="home">
+    <div className="hero-doodle doodle-star">✳</div><div className="hero-doodle doodle-squiggle">〰</div>
+    <div className="hero-copy">
+      <span className="eyebrow"><span className="status-dot" /> OPEN TO THE NEXT CHALLENGE</span>
+      <h1>Hey, I'm <span>Vaibhav.</span><br /><em>I make IT work better.</em></h1>
+      <p className="hero-lead">{profile.summary}</p>
+      <div className="hero-actions">
+        <a className="button button-primary" href="#projects">Explore my work <FaArrowDown /></a>
+        <button className="button button-quiet" onClick={onResume}><FaRegFilePdf /> View / save resume</button>
       </div>
-
-      <p className="max-w-xl mx-auto text-gray-700 dark:text-gray-300">
-        A tech enthusiast aiming to work in dynamic organizations where I can
-        apply my software and hardware troubleshooting knowledge, grow in a
-        cloud or DevOps-focused role, and contribute to modern IT systems.
-        Having 2+ years of experience in software licensing, tech support &
-        cloud infra. Strong skills in React, Python & system administration.
-      </p>
-
-      <div className="space-x-4 mt-4">
-        <a href="https://github.com/Mr-vabs" target="_blank" rel="noreferrer">
-          <FaGithub className="inline text-2xl" />
-        </a>
-        <a
-          href="https://linkedin.com/in/vebhv"
-          target="_blank"
-          rel="noreferrer"
-        >
-          <FaLinkedin className="inline text-2xl" />
-        </a>
+      <div className="social-row">
+        <a href={profile.socials.github} target="_blank" rel="noreferrer"><FaGithub /> GitHub</a>
+        <a href={profile.socials.linkedin} target="_blank" rel="noreferrer"><FaLinkedin /> LinkedIn</a>
+        <span>⌖ {profile.location}</span>
       </div>
-    </section>
-  );
-};
+    </div>
+    <div className="hero-aside">
+      <div className="avatar-frame"><img src={profile.profileImage} alt={`${profile.name} profile`} /><span className="orbit orbit-one" /><span className="orbit orbit-two" /></div>
+      <div className="floating-note note-top">Curious by default ✦</div>
+      <div className="experience-stamp"><strong>{experience.label}</strong><span>professional experience*</span></div>
+      <small className="experience-footnote">*Calculated from the dated roles in profile.ts.</small>
+    </div>
+    <a className="scroll-cue" href="#story">SCROLL TO EXPLORE <span>↓</span></a>
+  </section>;
+}

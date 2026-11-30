@@ -1,11 +1,2 @@
-export const Footer = () => (
-  <footer
-    className="text-center text-xs text-gray-500 py-6"
-    data-aos="fade-up"
-    data-aos-delay="100"
-  >
-    Built with ❤️ using React + Tailwind + Particles.js
-    <br />
-    Hosted on GitHub Pages
-  </footer>
-);
+import { profile } from "../data/profile";
+export function Footer() { return <footer className="site-footer"><div className="section-wrap footer-inner"><span>Made with curiosity & a little bit of caffeine ☕</span><span>© {new Date().getFullYear()} {profile.name}</span><a href="#home">Back to top ↑</a></div></footer>; }

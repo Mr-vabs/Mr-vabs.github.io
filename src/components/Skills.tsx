@@ -1,38 +1,10 @@
-export const Skills = () => {
-  const skills: string[] = [
-    "React Js",
-    "Python",
-    "ITIL",
-    "C",
-    "MS Office",
-    "License Compliance",
-    "Git",
-    "Microsoft Power BI",
-    "CSS",
-    "Linux Admin",
-    "Cloud Infra",
-    "Powershell",
-    "Pivot Tables",
-    "Data Analysis",
-    "Remote Support",
-    "Technical Support"
-  ];
+import { skillGroups } from "../data/skills";
+import { Reveal } from "./Reveal";
+import { SectionHeading } from "./SectionHeading";
 
-  return (
-    <section className="glass-card" data-aos="fade-right" data-aos-delay="150">
-      <h2 className="text-2xl font-semibold mb-4">
-        <i className="fas fa-code"></i> Skills
-      </h2>
-      <div className="flex flex-wrap gap-2">
-        {skills.map(skill => (
-          <span
-            key={skill}
-            className="bg-red-100 dark:bg-red-800 dark:text-white text-red-700 px-3 py-1 rounded-full text-sm"
-          >
-            {skill}
-          </span>
-        ))}
-      </div>
-    </section>
-  );
-};
+export function Skills() {
+  return <section className="section-wrap section-block" id="skills">
+    <SectionHeading kicker="MY TOOLKIT" title="A practical mix of skills." note="Grouped by the kind of work they help me get done. Edit src/data/skills.ts to maintain this list." />
+    <div className="skill-grid">{skillGroups.map((group, i) => <Reveal key={group.group} delay={i * 80}><article className="skill-card"><span className="skill-index">0{i + 1} / TOOLKIT</span><h3>{group.group}</h3><div className="tag-cloud">{group.items.map(item => <span className="tag" key={item}>{item}</span>)}</div></article></Reveal>)}</div>
+  </section>;
+}
