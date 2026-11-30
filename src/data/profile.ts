@@ -75,7 +75,7 @@ export const profile = {
   ],
   "achievements": [
     "Hacktoberfest contributor (2021, 2022 and 2023).",
-    "HackSquad — Top 10 (add edition/year and evidence link if you want this displayed)."
+    "HackSquad — Top 10 (2022)."
   ],
   "languages": [
     "Hindi",
