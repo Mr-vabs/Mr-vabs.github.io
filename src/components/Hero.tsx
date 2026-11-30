@@ -27,7 +27,7 @@ export function Hero({ onResume }: { onResume: () => void }) {
       <div className="avatar-frame"><img src={profile.profileImage} alt={`${profile.name} profile`} /><span className="orbit orbit-one" /><span className="orbit orbit-two" /></div>
       <div className="floating-note note-top">Curious by default ✦</div>
       <div className="experience-stamp"><strong>{experience.label}</strong><span>professional experience*</span></div>
-      /* <small className="experience-footnote">*Calculated from the dated roles in profile.ts.</small> */
+      {/* <small className="experience-footnote">*Calculated from the dated roles in profile.ts.</small> */}
     </div>
     <a className="scroll-cue" href="#story">SCROLL TO EXPLORE <span>↓</span></a>
   </section>;
