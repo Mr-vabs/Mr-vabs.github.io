@@ -18,6 +18,6 @@ export function Projects() {
       <div className="project-links">{project.repo && <a href={project.repo} target="_blank" rel="noreferrer"><FaGithub /> Source</a>}{project.live && <a href={project.live} target="_blank" rel="noreferrer"><FaArrowUpRightFromSquare /> Live project</a>}{!project.repo && !project.live && <span className="private-label">Private / internal work</span>}</div>
     </article></Reveal>)}</div>
     {visibleProjects.length === 0 && <p className="empty-state">No projects match that search. Try another keyword.</p>}
-    <p className="data-hint">Manage projects in <code>src/data/projects.ts</code> — add, edit, reorder, feature or hide without touching components.</p>
+    <p className="data-hint">{/* Manage projects in <code>src/data/projects.ts</code> — add, edit, reorder, feature or hide without touching components. */}</p>
   </section>;
 }
