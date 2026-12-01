@@ -88,7 +88,7 @@ export const projects = [
       "CSS"
     ],
     "repo": "https://github.com/Mr-vabs/Mr-vabs.github.io",
-    "live": "https://mr-vabs.github.io/",
+    "live": "https://mr-vabs-inkfolio.vercel.app",
     "featured": true,
     "visible": true,
     "order": 5
